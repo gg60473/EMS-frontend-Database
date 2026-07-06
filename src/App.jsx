@@ -6,7 +6,7 @@ function App() {
   const [formData, setFormData] = useState({
     name: "",
     department: "",
-    salary: "",
+    salary: ""
   });
 
   const API_URL = "http://localhost:4000/employees";
