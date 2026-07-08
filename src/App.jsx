@@ -100,7 +100,7 @@ function App() {
 
       <div className="employee-grid">
         {employees.map((employee) => (
-          <div key={employee.id} className="card">
+          <div key={employee._id} className="card">
             <h3>{employee.name}</h3>
 
             <p>Department: {employee.department}</p>
@@ -109,7 +109,7 @@ function App() {
 
             <button
               className="delete-btn"
-              onClick={() => deleteEmployee(employee.id)}
+              onClick={() => deleteEmployee(employee._id)}
             >
               Delete
             </button>
